@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Audios</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><h1>Audios</h1></header>
+
+  <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="imagen.html">Imágenes</a>
+    <a href="audio.html">Audios</a>
+    <a href="video.html">Videos</a>
+    <a href="embebido.html">Contenido Embebido</a>
+    <a href="opcional.html">Opcional</a>
+  </nav>
+
+  <main class="multimedia-lista">
+    <div class="item">
+      <audio controls>
+        <source src="media/audios/loro.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+      </audio>
+      <a class="btn" download="audio1.mp3" href="media/audios/loro.mp3">Descargar loro.mp3</a>
+    </div>
+
+    <div class="item">
+      <audio controls>
+        <source src="media/audios/perro.mp3" type="audio/mpeg" />
+      </audio>
+      <a class="btn" download="audio2.mp3" href="media/audios/perro.mp3">Descargar perro.mp3</a>
+    </div>
+  </main>
+</body>
+</html>

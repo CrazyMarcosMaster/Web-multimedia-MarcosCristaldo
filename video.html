@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Videos</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><h1>Videos MP4</h1></header>
+
+  <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="imagen.html">Imágenes</a>
+    <a href="audio.html">Audios</a>
+    <a href="video.html">Videos</a>
+    <a href="embebido.html">Contenido Embebido</a>
+    <a href="opcional.html">Opcional</a>
+  </nav>
+
+  <main class="multimedia-lista">
+    <div class="item">
+      <video controls width="400">
+        <source src="media/videos/loro.mp4" type="video/mp4" />
+        Tu navegador no soporta video.
+      </video>
+      <a class="btn" download="loro.mp4" href="media/videos/loro.mp4">Descargar loro.mp4</a>
+    </div>
+
+    <div class="item">
+      <video controls width="400">
+        <source src="media/videos/perro.mp4" type="video/mp4" />
+      </video>
+      <a class="btn" download="video2.mp4" href="media/videos/perro.mp4">Descargar loro.mp4</a>
+    </div>
+  </main>
+</body>
+</html>
